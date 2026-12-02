@@ -67,6 +67,8 @@ class App:
         ttk.Button(heading,text='MÜKELLEFLER',command=lambda:self.manage('client')).pack(side='right',padx=5)
         from ocr_settings import show as show_ocr_settings
         ttk.Button(heading,text='OCR AYARLARI',command=lambda:show_ocr_settings(self.root)).pack(side='right',padx=5)
+        from zirve_duzeltme_ui import show as show_correction
+        ttk.Button(heading,text='DÜZELTME',command=lambda:show_correction(self.root)).pack(side='right',padx=5)
         top = ttk.Frame(root,padding=12)
         top.pack(fill='x')
         ttk.Label(top,text='Mükellef').pack(side='left')
